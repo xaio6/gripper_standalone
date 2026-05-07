@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+*.exe binary
+*.dll binary
+*.pyd binary
+*.so binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary

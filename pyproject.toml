@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mark-gripper-standalone"
+version = "0.1.0"
+description = "Standalone gripper SDK and visualization UI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Proprietary" }
+authors = [
+  { name = "Mark Arm Team" }
+]
+dependencies = [
+  "pyserial>=3.5",
+  "numpy>=1.24",
+  "opencv-python>=4.8"
+]
+
+[project.scripts]
+gripper-ui = "gripper_standalone.ui:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gripper_standalone = ["config/*.json"]
